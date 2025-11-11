@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Estimate your plastic usage, understand resource impacts, and get tailored solutions to prevent waste."
+    />
+    <title>Plastic Usage Estimator | Ecobin</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="page-calculator">
+    <header class="site-header" data-header>
+      <div class="container nav-container">
+        <a href="index.html" class="brand">
+          <span class="brand-icon" aria-hidden="true">♻</span>
+          <span class="brand-text">
+            <span class="brand-name">Ecobin</span>
+            <span class="brand-tagline">Digital Awareness</span>
+          </span>
+        </a>
+        <div class="nav-group">
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            data-nav-toggle
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <nav class="main-nav" aria-label="Primary navigation" data-nav>
+            <ul class="nav-list">
+              <li><a class="nav-link" href="index.html">Home</a></li>
+              <li>
+                <a class="nav-link" href="digital-awareness.html">Digital Awareness</a>
+              </li>
+              <li><a class="nav-link" href="take-pledge.html">Take Pledge</a></li>
+              <li>
+                <a class="nav-link active" href="plastic-calculator.html">Usage Estimator</a>
+              </li>
+              <li><a class="nav-link" href="about.html">About Us</a></li>
+              <li><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+              <a class="btn btn-pill" href="take-pledge.html">Take the Pledge</a>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <div class="nav-scrim" data-nav-scrim></div>
+    </header>
+
+    <main>
+      <section class="hero slim">
+        <div class="container hero-content">
+          <div>
+            <h1>Estimate Your Plastic Footprint</h1>
+            <p>
+              Track your weekly plastic habits to see the hidden water, energy, and carbon costs. Ecobin
+              will guide you toward solutions that stick.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#estimator">Start Calculation</a>
+              <a class="btn btn-outline" href="digital-awareness.html">Explore Awareness Tools</a>
+            </div>
+          </div>
+          <div class="hero-visual calculator-visual">
+            <div class="counter-card">
+              <p class="card-title">Average Plastic Footprint</p>
+              <p class="card-metric">
+                <span data-counter data-target="240">0</span> items / month
+              </p>
+              <p class="card-caption">Households before Ecobin interventions</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="estimator" class="section">
+        <div class="container calculator-grid">
+          <div class="form-card">
+            <h2>Plastic Usage Estimator</h2>
+            <form id="plasticCalculator" class="stacked-form" novalidate>
+              <div class="form-field">
+                <label for="bottles">Single-use drink bottles per week</label>
+                <input id="bottles" name="bottles" type="number" min="0" step="1" value="0" />
+              </div>
+              <div class="form-field">
+                <label for="bags">Plastic shopping bags per week</label>
+                <input id="bags" name="bags" type="number" min="0" step="1" value="0" />
+              </div>
+              <div class="form-field">
+                <label for="takeout">Takeaway containers & cutlery per week</label>
+                <input id="takeout" name="takeout" type="number" min="0" step="1" value="0" />
+              </div>
+              <div class="form-field">
+                <label for="otherWeight">Other plastic items (grams/week)</label>
+                <input id="otherWeight" name="otherWeight" type="number" min="0" step="10" value="0" />
+              </div>
+              <button type="submit" class="btn btn-primary btn-large">Calculate Impact</button>
+              <p class="form-feedback" data-calculator-feedback role="status"></p>
+            </form>
+          </div>
+          <aside class="result-card" data-calculator-result hidden>
+            <h3>Your Plastic Snapshot</h3>
+            <p class="result-metric">
+              <strong data-monthly-items>0</strong> single-use items each month
+            </p>
+            <ul class="result-stats">
+              <li>
+                <span class="label">Estimated weight</span>
+                <strong data-monthly-weight>0 kg</strong>
+              </li>
+              <li>
+                <span class="label">Water footprint</span>
+                <strong data-water-saved>0 L at risk</strong>
+              </li>
+              <li>
+                <span class="label">Energy footprint</span>
+                <strong data-energy-saved>0 kWh at risk</strong>
+              </li>
+              <li>
+                <span class="label">CO₂ footprint</span>
+                <strong data-carbon>0 kg CO₂e</strong>
+              </li>
+            </ul>
+            <div class="result-advice" data-solution-target>
+              <h4>Focus Area</h4>
+              <p>Enter your weekly usage to reveal tailored solutions.</p>
+            </div>
+            <a class="btn btn-outline btn-large" href="take-pledge.html">Commit to Reduce</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-muted">
+        <div class="container">
+          <header class="section-header">
+            <h2>Solutions to Prevent Excessive Plastic Waste</h2>
+            <p>
+              Pick one action from each category to cut your footprint by at least 40% in eight weeks.
+            </p>
+          </header>
+          <div class="grid grid-3 solution-grid">
+            <article class="solution-card">
+              <h3>Refill & Reuse</h3>
+              <ul>
+                <li>Switch to bulk refill stations for beverages and cleaning supplies.</li>
+                <li>Carry collapsible containers and steel cutlery for takeout.</li>
+                <li>Set up office or campus refill bars with automation counters.</li>
+              </ul>
+            </article>
+            <article class="solution-card">
+              <h3>Redesign Habits</h3>
+              <ul>
+                <li>Plan weekly markets with cloth bags and crate pooling.</li>
+                <li>Host community “plastic fasts” rewarding low-waste champions.</li>
+                <li>Adopt a visible Ecobin to track and celebrate collective wins.</li>
+              </ul>
+            </article>
+            <article class="solution-card">
+              <h3>Policy & Influence</h3>
+              <ul>
+                <li>Request retailers to offer deposit-return incentives for bottles.</li>
+                <li>Publish neighborhood plastic dashboards with water/energy stats.</li>
+                <li>Advocate for compostable alternatives and producer responsibility.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section callout">
+        <div class="container callout-card">
+          <div>
+            <h2>Track Progress and Celebrate Reductions</h2>
+            <p>
+              Sync your calculator results with Ecobin pledge dashboards to showcase how your community
+              safeguards critical resources week after week.
+            </p>
+          </div>
+          <a class="btn btn-primary btn-large" href="digital-awareness.html">Build Awareness</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>Ecobin</h3>
+          <p>
+            A digital awareness system helping communities reduce plastic waste
+            and safeguard critical resources.
+          </p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="digital-awareness.html">Digital Awareness</a></li>
+            <li><a href="take-pledge.html">Take Pledge</a></li>
+            <li><a class="active" href="plastic-calculator.html">Usage Estimator</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Stay Updated</h4>
+          <form class="subscribe-form" data-newsletter>
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input
+              id="newsletter-email"
+              type="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+            <button type="submit" class="btn btn-pill">Subscribe</button>
+          </form>
+          <p class="small-print">
+            Join the Ecobin bulletin for monthly insights on plastic-free
+            living.
+          </p>
+        </div>
+      </div>
+      <p class="footer-note">
+        © <span data-year></span> Ecobin. Designed for a resilient planet.
+      </p>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
+
