@@ -1,2 +1,2 @@
 # Resource-Depletion
-Ecobin : A digital awareness system to reduce plastic waste
+Ecobin began as a grassroots response to plastic-laden coastlines. Today it is a digital-first movement connecting community insights to resource regeneration.
